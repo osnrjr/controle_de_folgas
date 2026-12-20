@@ -62,8 +62,8 @@ O mesmo do menu **Tutorial**, com dados fictícios.
 ![Tela: Mudar só um dia, com o lápis](imagens/lapis.png)
 
 - Clique no lápis ao lado do nome, na semana desejada. A linha abre com a faixa “Escolha e clique nos dias”.
-- Escolha o tipo (Folga, Trabalhado, Atestado…) e clique nos dias. Cada clique já salva; repetir o mesmo tipo desfaz.
-- Só aquele dia muda: as outras semanas continuam iguais. “Concluir” fecha a linha.
+- Escolha o tipo (Folga, Trabalhado, Atestado…) e clique nos dias. O dia pintado fica com contorno laranja: ainda não foi salvo. Repetir o mesmo tipo desfaz.
+- “Concluir” salva todos os dias pintados de uma vez e fecha a linha; “Cancelar” descarta. Só aqueles dias mudam: as outras semanas continuam iguais.
 
 ### 6. Mudar a escala daqui para frente
 
